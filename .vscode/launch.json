@@ -6,6 +6,223 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Pegawai04",
+            "request": "launch",
+            "mainClass": "Java.JobsheetLatihan.Pegawai04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "NilaiMhs04",
+            "request": "launch",
+            "mainClass": "Java.JobsheetLatihan.NilaiMhs04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Internet04",
+            "request": "launch",
+            "mainClass": "Java.JobsheetLatihan.Internet04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Percobaan3",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet14.Percobaan3",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Percobaan2",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet14.Percobaan2",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Percobaan1",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet14.Percobaan1",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "RekapLaundry04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet12.RekapLaundry04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "RekapLaundryDinamis04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet12.RekapLaundryDinamis04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "BankSampah04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet12.BankSampah04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "KubusLimas04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet12.KubusLimas04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "LacakFungsi04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet12.LacakFungsi04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "HitungBalokFungsi04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet12.HitungBalokFungsi04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "HitungBalok04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet12.HitungBalok04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Kafe404",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet12.Kafe404",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Kafe304",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet12.Kafe304",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Kafe204",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet12.Kafe204",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Kafe104",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet12.Kafe104",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "quiz2",
+            "request": "launch",
+            "mainClass": "Java.QUIZ2.quiz2",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "quiz2",
+            "request": "launch",
+            "mainClass": "quiz2",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Survei04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet10.Survei04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "SIAKAD04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet10.SIAKAD04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Numbers04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet10.Numbers04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "BioskopWithScanner04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet10.BioskopWithScanner04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Bioskop04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet10.Bioskop04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "TugasKafe04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet9.TugasKafe04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Tugasnilai04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet9.Tugasnilai04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Sortnilai04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet9.Sortnilai04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Searchnilai04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet9.Searchnilai04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Arrayratanilai04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet9.Arrayratanilai04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Arraynilai04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet9.Arraynilai04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
+            "name": "Arraybilangan04",
+            "request": "launch",
+            "mainClass": "Java.Jobsheet9.Arraybilangan04",
+            "projectName": "Daspro_e4c32e40"
+        },
+        {
+            "type": "java",
             "name": "Tugas304",
             "request": "launch",
             "mainClass": "Java.Jobsheet8.Tugas304",
